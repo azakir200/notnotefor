@@ -1,0 +1,27 @@
+NOTNOTE — PACK DE PUBLICATION
+
+Ce dossier contient index.html, prêt à être publié sur un hébergeur statique.
+Il est configuré avec l'URL Supabase du projet NOTNOTE et une clé publique publishable.
+
+PUBLICATION AVEC NETLIFY DROP
+1. Décompressez le dossier NOTNOTE_publication si vous avez téléchargé le ZIP.
+2. Ouvrez https://app.netlify.com/drop
+3. Connectez-vous à Netlify si demandé.
+4. Faites glisser le dossier NOTNOTE_publication dans la zone de dépôt.
+5. Netlify publie le site et affiche une adresse en *.netlify.app.
+
+APRÈS LA PUBLICATION — CONFIGURATION SUPABASE AUTH
+1. Ouvrez le dashboard Supabase du projet NOTNOTE.
+2. Allez dans Authentication > URL Configuration.
+3. Dans Site URL, mettez l'adresse HTTPS Netlify attribuée au site.
+4. Ajoutez aussi cette même adresse dans Redirect URLs (par exemple https://votre-site.netlify.app/**).
+5. Enregistrez.
+
+SÉCURITÉ
+- Le fichier utilise uniquement la clé publique publishable, conçue pour être utilisée dans le navigateur.
+- N'ajoutez jamais une clé secret ou service_role dans le HTML.
+- Les politiques RLS de la base doivent rester activées.
+- Les codes de démonstration sont publics et ne doivent pas servir pour des données réelles.
+
+IMPORTANT
+La publication rend le site accessible par son URL. Elle ne rend pas les données scolaires publiques : l'application utilise Supabase Auth et les politiques RLS de la base.
